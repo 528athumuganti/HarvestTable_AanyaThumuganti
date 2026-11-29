@@ -3,13 +3,6 @@ background-image: url('checkeredImage.png');
 
 }
 
-#tickets {
-width: 100%;
-height: 600px:
-background-color: white;
-
-}
-
 .navbar {
   background-color: #7a3e2c;
   height: 100px;
@@ -34,6 +27,28 @@ background-color: white;
     text-shadow: ;
 
 }
+
+section[id] {
+  width: 100%;
+  height: 600px:
+  padding: 5rem 2rem;
+  background-color: white;
+  border-bottom: 1px solid #000000; 
+
+}
+
+
+
+
+#tickets {
+width: 100%;
+height: 600px:
+background-color: white;
+
+}
+
+
+
 
 
 
