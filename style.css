@@ -1,5 +1,5 @@
 body {
-background-image: url('thanksgivingBackground.png');
+background-image: url('checkeredImage.png');
 
 }
 
@@ -26,6 +26,7 @@ background-color: white;
     color: #bc955c;
     font-size: 20px;
     text-align: center;
+    text-decoration: none;
 
 }
 
