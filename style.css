@@ -16,7 +16,7 @@ background-image: url('checkeredImage.png');
 .navbar ul {
     list-style-type: none;
     font-family: 'Kaushan Script';
-    color: #bc955c;
+    text-decoration-color: #bc955c;
     font-size: 20px;
     text-align: center;
     text-decoration: none;
