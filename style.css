@@ -27,9 +27,18 @@ body {
 
 .navbar .nav-link {
   color: #bc955c !important;
-  font-size: 20px;
+  font-size: 30px;
   padding: 20px;
 }
+
+.navbar .nav-link:hover {
+  font-size: 35px;
+  text-decoration: underline;
+  text-decoration-color: #bc955c;
+  text-decoration-thickness: 5px;
+  transition: color 0.3s ease, text-decoration-color 0.3s ease;
+}
+
 
 .container-fluid > section:nth-of-type(even) {
   background-color: white;
