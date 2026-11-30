@@ -67,6 +67,7 @@ body {
 }
 
 .container-fluid > section::after {
+  content: "";
   position: absolute;
   left: 0;
   bottom: 4px; 
