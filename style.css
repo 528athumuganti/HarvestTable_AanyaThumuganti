@@ -7,7 +7,7 @@ body {
 
 .navbar {
   background-color: #7a3e2c;
-  min-height: 75px;
+  max-height: 75px;
   width: 100%;
   padding: 15px 30px;
   position: sticky;
