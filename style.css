@@ -1,6 +1,8 @@
 body {
-background-image: url('checkeredImage.png');
-
+  background-image: url('checkeredImage.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .navbar {
@@ -29,21 +31,19 @@ background-image: url('checkeredImage.png');
 }
 
 .container-fluid > section:nth-of-type(even) {
-  background-color: transparent;
+  background-color: white;
   width: 100%;
   min-height: 600px;
   padding: 5rem 2rem;
-  background-color: transparent;
   border-bottom: 1px solid #000000; 
 
 }
 
 .container-fluid > section:nth-of-type(odd) {
-  background-color: #ffffff;
+  background-color: transparent;
   width: 100%;
   min-height: 600px;
   padding: 5rem 2rem;
-  background-color: transparent;
   border-bottom: 1px solid #000000; 
 }
 
