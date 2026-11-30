@@ -1,33 +1,34 @@
 body {
   background-image: url('checkeredImage.png');
-  background-size: cover;
+  background-size: 300px;
   background-position: center;
-  background-repeat: no-repeat;
+  background-repeat: repeat;
 }
 
 .navbar {
   background-color: #7a3e2c;
-  height: 100px;
+  min-height: 100px;
   width: 100%;
   padding: 15px 30px;
   position: sticky;
   top: 0;
   z-index: 1000;
+  overflow:none;
 }
 
 .navbar ul {
     list-style-type: none;
     font-family: 'Kaushan Script';
     text-decoration-color: #bc955c;
-    font-size: 45px;
     text-align: center;
     text-decoration: none;
 
 }
 
-.navbar ul:hover {
-    text-shadow: ;
-
+.navbar .nav-link {
+  color: #bc955c !important;
+  font-size: 45px;
+  padding: 20px;
 }
 
 .container-fluid > section:nth-of-type(even) {
