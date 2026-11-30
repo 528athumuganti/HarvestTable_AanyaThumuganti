@@ -17,7 +17,7 @@ background-image: url('checkeredImage.png');
     list-style-type: none;
     font-family: 'Kaushan Script';
     text-decoration-color: #bc955c;
-    font-size: 20px;
+    font-size: 45px;
     text-align: center;
     text-decoration: none;
 
@@ -46,6 +46,24 @@ background-image: url('checkeredImage.png');
   background-color: transparent;
   border-bottom: 1px solid #000000; 
 }
+
+
+.info-div {
+background-color: #683329;
+height: 75%;
+width: 90%;
+border-radius: 15px;
+position: fixed;
+
+
+}
+
+
+
+
+
+
+
 
 
 
