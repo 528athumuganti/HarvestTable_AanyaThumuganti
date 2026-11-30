@@ -64,12 +64,16 @@ body {
 
 .font {
 font-family: 'Kaushan Script';
-font-size: 35px;
 }
 
+.smallFont {
+font-size: 25px;
 
+}
 
-
+.bigFont {
+font-size: 35px;
+}
 
 
 
