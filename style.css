@@ -51,11 +51,19 @@ body {
 
 .info-div {
   background-color: #683329;
-  width: 90%;
+  width: 80%;
   border-radius: 15px;
   margin: 0 auto;
   min-height: 450px;
   color: #bc955c;
+}
+
+.container-fluid > section {
+  position: relative;
+  width: 100%;
+  min-height: 600px;
+  padding: 5rem 2rem;
+  scroll-margin-top: 85px;
 }
 
 .container-fluid > section::after {
