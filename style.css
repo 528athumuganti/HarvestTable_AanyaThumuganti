@@ -32,7 +32,7 @@ section[id] {
   width: 100%;
   min-height: 600px;
   padding: 5rem 2rem;
-  background-color: white;
+  background-color: transparent;
   border-bottom: 1px solid #000000; 
 
 }
