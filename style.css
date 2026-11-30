@@ -58,8 +58,14 @@ body {
   color: #bc955c;
 }
 
+.gold-border {
+  border-color: #bc955c !important;
+}
 
-
+.font {
+font-family: 'Kaushan Script';
+font-size: 35px;
+}
 
 
 
