@@ -7,7 +7,7 @@ body {
 
 .navbar {
   background-color: #7a3e2c;
-  min-height: 100px;
+  min-height: 75px;
   width: 100%;
   padding: 15px 30px;
   position: sticky;
@@ -51,11 +51,11 @@ body {
 
 .info-div {
 background-color: #683329;
-height: 75%;
 width: 90%;
 border-radius: 15px;
-position: center relative;
-
+margin: 0 auto;
+min-height: 450px;
+color: #bc955c;
 }
 
 
