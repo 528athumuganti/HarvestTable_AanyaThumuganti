@@ -26,17 +26,23 @@ body {
 }
 
 .navbar .nav-link {
+  display: inline-block;
   color: #bc955c !important;
   font-size: 30px;
   padding: 20px;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: 4px;
+  text-underline-offset: 6px;
+  transition: transform 0.25s ease, color 0.25s ease, text-decoration-color 0.25s ease;
 }
 
 .navbar .nav-link:hover {
   font-size: 35px;
   text-decoration: underline;
-  text-decoration-color: #bc955c;
+  text-decoration-color: #bc955c !important;
   text-decoration-thickness: 5px;
-  transition: color 0.3s ease, text-decoration-color 0.3s ease;
+  transform: scale(1.12);
 }
 
 
