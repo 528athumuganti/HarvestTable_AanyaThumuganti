@@ -184,12 +184,16 @@ font-size: 40px;
 font-family: 'Tinos';
 }
 
+.goldcolor {
+ color: #bc955c !important;
+}
+
 
 
 footer {
-height: 75px;
+height: 95px;
 width: 100%;
-background-color: #a04d23bb;
-
+background-color: transparent;
+z-index: 100;
 
 }
