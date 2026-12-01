@@ -44,6 +44,24 @@ body {
   transform: scale(1.12);
 }
 
+.classic-btn {
+    background-color: red;
+    color: #ffffff;
+    font-weight: 600;
+    padding: 12px 24px;
+    border: black 6px;
+    border-radius: 6px;
+    cursor: grab;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+    transition: #bc955c 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
+  }
+
+
+
+
+
+
+
 
 .container-fluid > section:nth-of-type(even) {
   background-color: white;
