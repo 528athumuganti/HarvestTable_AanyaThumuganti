@@ -69,13 +69,11 @@ body {
 
 
 
-
 .container-fluid > section:nth-of-type(even) {
-  background-color: white;
+  background-color: #ffffff45;
   width: 100%;
   min-height: 600px;
   padding: 5rem 2rem;
-  border-bottom: 1px solid #000000; 
 
 }
 
@@ -84,7 +82,6 @@ body {
   width: 100%;
   min-height: 600px;
   padding: 5rem 2rem;
-  border-bottom: 1px solid #000000; 
 }
 
 
@@ -115,7 +112,7 @@ body {
   background-repeat: repeat-x;
   background-position: bottom;
   background-size: 280px 36px;
-  background-image: url('starBorder.png');
+  /* background-image: url('starBorder.png'); */
 }
 
 
@@ -187,10 +184,58 @@ font-family: 'Tinos';
 
 
 
+@media (max-width: 768px) {
+
+  .info-div {
+    width: 95%;
+    min-height: auto;
+  }
+
+  .bigFont {
+    font-size: 30px;
+  }
+
+  .smallFont {
+    font-size: 18px;
+  }
+
+  .container-fluid > section {
+    min-height: auto;
+    padding: 3rem 1rem;
+  }
+
+  body {
+    background-size: 180px;
+  }
+
+  .menu-table th,
+  .menu-table td {
+    padding: 0.65rem 0.5rem !important;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 footer {
 height: 95px;
 width: 100%;
-background-color: transparent;
+background-color: #7a3e2c;
 z-index: 100;
 
 }
+
