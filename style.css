@@ -79,7 +79,7 @@ body {
 
 
 .container-fluid > section:nth-of-type(even) {
-  background-color: #ffffff45;
+  background-color: #ffffff99;
   width: 100%;
   min-height: 600px;
   padding: 5rem 2rem;
