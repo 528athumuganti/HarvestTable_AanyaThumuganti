@@ -1,8 +1,9 @@
 body {
   background-image: url('checkeredImage.png');
-  background-size: 800px;
+  background-size: cover 800px;
   background-position: center;
   background-repeat: repeat;
+  background-attachment: fixed;
 }
 
 .navbar {
@@ -64,6 +65,14 @@ body {
     0 0 100px #bc955c, 0 0 100px #bc955c;
   transition: 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
 
+  }
+
+  .img-hover:hover {
+    cursor: pointer;
+  box-shadow: 0 0 1px #bc955c,
+    0 0 25px #bc955c, 0 0 50px #bc955c,
+    0 0 5px #bc955c, 0 0 100px #bc955c;
+  transition: 0.2s ease, transform 0.1s ease, box-shadow 0.2s ease;
   }
 
 
@@ -206,6 +215,7 @@ font-family: 'Tinos';
 
   body {
     background-size: 180px;
+    
   }
 
   .menu-table th,
